@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departments | Holistic General Hospital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Outfit', sans-serif; }
+        .nav-link { position: relative; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 2px; bottom: -4px; left: 0; background-color: #2563eb; transition: width 0.3s; }
+        .nav-link:hover::after { width: 100%; }
+    </style>
+</head>
+<body class="bg-white text-slate-800">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-[#2563eb] rounded flex items-center justify-center">
+                    <i class="ri-add-line text-white text-xl"></i>
+                </div>
+                <div class="leading-none">
+                    <span class="text-lg font-extrabold text-slate-900 block tracking-tight uppercase">Holistic General</span>
+                    <span class="text-[10px] font-bold text-blue-600 uppercase tracking-widest block">Hospital</span>
+                </div>
+            </a>
+
+            <nav class="hidden lg:flex items-center space-x-8 text-[15px] font-semibold text-slate-700">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="departments.html" class="nav-link text-blue-600">Departments</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <button class="p-2 text-slate-400 hover:text-blue-600 transition-colors">
+                    <i class="ri-search-line text-xl"></i>
+                </button>
+                <a href="#" class="hidden md:block bg-slate-900 text-white px-5 py-2.5 rounded-md text-[14px] font-bold hover:bg-slate-800 transition-all">
+                    Request Appointment
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-slate-50 py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl lg:text-6xl font-extrabold text-slate-900 mb-6">Our Medical Departments</h1>
+            <p class="text-slate-500 max-w-2xl mx-auto font-medium text-lg leading-relaxed">
+                Specialized care leads to specific results. Explore our wide range of clinical excellence departments.
+            </p>
+        </div>
+    </section>
+
+    <!-- Departments Grid -->
+    <section class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Care Area 1 -->
+                <div class="p-8 border border-slate-100 rounded-2xl hover:border-blue-200 hover:bg-blue-50/20 transition-all group">
+                    <i class="ri-user-heart-line text-3xl text-blue-600 mb-6 block group-hover:scale-110 transition-transform"></i>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Adult Medicine</h4>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed">Our primary care physicians provide comprehensive care for health maintenance and acute illnesses.</p>
+                </div>
+                <!-- Care Area 2 -->
+                <div class="p-8 border border-slate-100 rounded-2xl hover:border-blue-200 hover:bg-blue-50/20 transition-all group">
+                    <i class="ri-pulse-line text-3xl text-blue-600 mb-6 block group-hover:scale-110 transition-transform"></i>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Cardiology</h4>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed">Expert diagnosis and management of complex cardiovascular conditions using state-of-the-art tech.</p>
+                </div>
+                <!-- Care Area 3 -->
+                <div class="p-8 border border-slate-100 rounded-2xl hover:border-blue-200 hover:bg-blue-50/20 transition-all group">
+                    <i class="ri-brain-line text-3xl text-blue-600 mb-6 block group-hover:scale-110 transition-transform"></i>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Neurology</h4>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed">Specialized Treatment for disorders of the nervous system, including brain, spinal cord, and nerves.</p>
+                </div>
+                <!-- Care Area 4 -->
+                <div class="p-8 border border-slate-100 rounded-2xl hover:border-blue-200 hover:bg-blue-50/20 transition-all group">
+                    <i class="ri-hospital-line text-3xl text-blue-600 mb-6 block group-hover:scale-110 transition-transform"></i>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Surgery</h4>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed">Advanced surgical procedures across multiple specialties including minimally invasive techniques.</p>
+                </div>
+                <!-- Care Area 5 -->
+                <div class="p-8 border border-slate-100 rounded-2xl hover:border-blue-200 hover:bg-blue-50/20 transition-all group">
+                    <i class="ri-microscope-line text-3xl text-blue-600 mb-6 block group-hover:scale-110 transition-transform"></i>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Oncology</h4>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed">Empathetic and comprehensive cancer care including diagnostics, chemo, and targeted therapies.</p>
+                </div>
+                <!-- Care Area 6 -->
+                <div class="p-8 border border-slate-100 rounded-2xl hover:border-blue-200 hover:bg-blue-50/20 transition-all group">
+                    <i class="ri-women-line text-3xl text-blue-600 mb-6 block group-hover:scale-110 transition-transform"></i>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">OB/GYN</h4>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed">Full range of women’s health services from prenatal care to reproductive health and menopause.</p>
+                </div>
+                <!-- Care Area 7 -->
+                 <div class="p-8 border border-slate-100 rounded-2xl hover:border-blue-200 hover:bg-blue-50/20 transition-all group">
+                    <i class="ri-footprint-line text-3xl text-blue-600 mb-6 block group-hover:scale-110 transition-transform"></i>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Orthopedic Surgery</h4>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed">Specialized care for bones, joints, and ligaments with high surgical success rates.</p>
+                </div>
+                <!-- Care Area 8 -->
+                <div class="p-8 border border-slate-100 rounded-2xl hover:border-blue-200 hover:bg-blue-50/20 transition-all group">
+                    <i class="ri-heart-pulse-line text-3xl text-blue-600 mb-6 block group-hover:scale-110 transition-transform"></i>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Pain Management</h4>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed">Integrated approach to managing chronic and acute pain to improve quality of life.</p>
+                </div>
+                <!-- Care Area 9 -->
+                <div class="p-8 border border-slate-100 rounded-2xl hover:border-blue-200 hover:bg-blue-50/20 transition-all group">
+                    <i class="ri-virus-line text-3xl text-blue-600 mb-6 block group-hover:scale-110 transition-transform"></i>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Urology</h4>
+                    <p class="text-slate-500 text-sm mb-6 leading-relaxed">Care for the urinary tract system and reproductive health of men and women.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Shared) -->
+    <footer class="bg-black text-white pt-24 pb-12">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-4 gap-12 mb-20">
+                <div class="lg:col-span-1">
+                    <a href="index.html" class="flex items-center space-x-2 mb-8">
+                        <div class="w-8 h-8 bg-blue-600 rounded flex items-center justify-center">
+                            <i class="ri-add-line text-white text-xl"></i>
+                        </div>
+                        <div class="leading-none">
+                            <span class="text-lg font-extrabold text-white block tracking-tight uppercase">Holistic General</span>
+                            <span class="text-[10px] font-bold text-blue-400 uppercase tracking-widest block">Hospital</span>
+                        </div>
+                    </a>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-8">
+                        Providing the highest quality healthcare through innovation, compassion, and excellence.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-extrabold uppercase text-xs tracking-widest mb-8">Main Links</h4>
+                    <ul class="space-y-4 text-slate-400 text-sm font-bold">
+                        <li><a href="index.html" class="hover:text-blue-400">Home</a></li>
+                        <li><a href="departments.html" class="hover:text-blue-400">Departments</a></li>
+                        <li><a href="about.html" class="hover:text-blue-400">About Us</a></li>
+                        <li><a href="contact.html" class="hover:text-blue-400">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                     <h4 class="font-extrabold uppercase text-xs tracking-widest mb-8">Patient Services</h4>
+                    <ul class="space-y-4 text-slate-400 text-sm font-bold">
+                        <li><a href="#" class="hover:text-blue-400">Find a Doctor</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Patient Portal</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Bill Pay</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-extrabold uppercase text-xs tracking-widest mb-8">Contact Info</h4>
+                    <ul class="space-y-4 text-slate-400 text-sm font-bold">
+                        <li><i class="ri-map-pin-line mr-2 text-blue-600"></i>720 West Main St, Chicago</li>
+                        <li><i class="ri-phone-line mr-2 text-blue-600"></i>+1 (800) 456-7890</li>
+                        <li><i class="ri-mail-line mr-2 text-blue-600"></i>info@holistic-hospital.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-900 pt-12 text-center text-[10px] font-bold text-slate-500 uppercase tracking-widest">
+                &copy; 2026 Holistic General Hospital. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
